@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { PostList } from "@/components/post-list";
+import { SearchablePostList } from "@/components/post-list";
 import { TopicNav } from "@/components/topic-nav";
 import { getPosts } from "@/lib/posts";
 
@@ -14,10 +14,10 @@ export default function BlogPage() {
     <>
       <h1 className="font-display text-4xl leading-tight sm:text-5xl">Posts</h1>
       <p className="mt-3 mb-8 text-lg text-muted">Every post, newest first.</p>
-      <div className="mb-8">
+      <div className="mb-6">
         <TopicNav />
       </div>
-      <PostList posts={getPosts()} />
+      <SearchablePostList posts={getPosts()} />
     </>
   );
 }

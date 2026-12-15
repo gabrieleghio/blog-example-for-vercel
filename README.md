@@ -41,12 +41,16 @@ The site name and description are in `src/lib/site.ts`.
 | Path              | Page                    |
 | ----------------- | ----------------------- |
 | `/`               | Latest and recent posts |
-| `/blog`           | All posts               |
+| `/blog`           | All posts, with search  |
 | `/blog/[slug]`    | A single post           |
 | `/topics/[topic]` | Posts in one topic      |
 | `/about`          | About the blog          |
 | `/feed.xml`       | RSS feed                |
 | `/sitemap.xml`    | Sitemap                 |
+
+## Search
+
+The search box on `/blog` filters posts in the browser by title, excerpt, topic, author and body text. Each post's text is sent with the page, which suits a small blog. With hundreds of long posts, use a search service or leave the body out in `src/lib/search.ts`.
 
 ## Use real content
 
